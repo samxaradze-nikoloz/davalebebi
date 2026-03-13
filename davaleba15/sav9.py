@@ -1,0 +1,6 @@
+def sum(lst):
+    if len(lst) == 0:
+        return 0
+    return lst[0] + sum(lst[1:])
+numbers = [1, 2, 3, 4, 5]
+print(sum(numbers))
